@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "468197630922",
+    "project_id": "bettacare-app",
+    "storage_bucket": "bettacare-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468197630922:android:c342ca8208492618ac2533",
+        "android_client_info": {
+          "package_name": "com.bettacare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAh63c0tGjnozQBIvezg8Z_npGHi7sYif0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
